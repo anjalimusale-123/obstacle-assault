@@ -1,0 +1,16 @@
+# Unreal generated folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+
+# Visual Studio files
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+*.sdf
+*.opendb
