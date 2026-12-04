@@ -19,6 +19,20 @@ Every level is a test of timing and precision. One mistimed jump and you are bac
 
 ---
 
+## ▶️ Play the Game (Windows)
+
+You do **not** need Unreal Engine to play. Just download the packaged build:
+
+1. Go to the **[Releases page](https://github.com/anjalimusale-123/obstacle-assault/releases/latest)**.
+2. Under **Assets**, download **`parkore-game.zip`**.
+3. **Right-click the zip → Extract All.**
+4. Open the extracted folder and double-click the game's **`.exe`** file (for example `ObstacaleAssault.exe`).
+5. If Windows shows "Windows protected your PC", click **More info → Run anyway**.
+
+> Requires Windows 10/11 (64-bit) and a PC with a dedicated or modern integrated graphics card.
+
+---
+
 ## 🕹️ Controls
 
 > Update this table to match your project's input settings.
@@ -28,7 +42,7 @@ Every level is a test of timing and precision. One mistimed jump and you are bac
 | Move | `W` `A` `S` `D` |
 | Look around | Mouse |
 | Jump | `Space` |
-| Quit | `Esc` |
+| Quit | `Alt + F4` |
 
 ---
 
@@ -95,7 +109,7 @@ obstacle-assault/
 - [ ] Checkpoints
 - [ ] Timer and best-time leaderboard
 - [ ] Sound effects and music
-- [ ] Packaged Windows build in Releases
+- [x] Packaged Windows build in Releases
 
 ---
 
@@ -105,6 +119,3 @@ Created by **[anjalimusale-123](https://github.com/anjalimusale-123)**.
 
 ---
 
-## 📄 License
-
-This project is for learning and portfolio purposes. Add a license of your choice (for example MIT) if you want others to reuse it.
