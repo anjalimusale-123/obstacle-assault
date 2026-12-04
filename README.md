@@ -24,7 +24,7 @@ Every level is a test of timing and precision. One mistimed jump and you are bac
 You do **not** need Unreal Engine to play. Just download the packaged build:
 
 1. Go to the **[Releases page](https://github.com/anjalimusale-123/obstacle-assault/releases/latest)**.
-2. Under **Assets**, download **`parkore-game.zip`**.
+2. Under **Assets**, download **`Obstacle Assault.zip`**.
 3. **Right-click the zip → Extract All.**
 4. Open the extracted folder and double-click the game's **`.exe`** file (for example `ObstacaleAssault.exe`).
 5. If Windows shows "Windows protected your PC", click **More info → Run anyway**.
